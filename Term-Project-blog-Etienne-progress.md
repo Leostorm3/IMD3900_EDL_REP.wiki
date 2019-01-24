@@ -13,7 +13,7 @@ we also decided to add a co-op element to the game where one user with is phone 
 I made a lot of research on how horror can be used in games.
 
 here are the pictures from the meeting 
-![](https://i.imgur.com/Q0guXg1.jpg)
+![](https://i.imgur.com/Q0guXg1.jpg )
 ![](https://i.imgur.com/TsbkUYT.jpg)
 ![](https://i.imgur.com/cPTfG6C.jpg)
  ![](https://i.imgur.com/6dcwlNf.jpg)
