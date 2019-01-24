@@ -14,8 +14,8 @@ I made a lot of research on how horror can be used in games.
 
 here are the pictures from the meeting 
 
-<a href="url"><img src="https://i.imgur.com/Q0guXg1.jpg" align="left" height="480"></a>
-<a href="url"><img src="https://i.imgur.com/TsbkUYT.jpg" align="left" height="480" ></a>
-<a href="url"><img src="https://i.imgur.com/cPTfG6C.jpg" align="left" height="480" ></a>
-<a href="url"><img src="https://i.imgur.com/6dcwlNf.jpg" align="left" height="480"></a>
+<a href="https://i.imgur.com/Q0guXg1.jpg"><img src="https://i.imgur.com/Q0guXg1.jpg" align="left" height="200"></a>
+<a href="https://i.imgur.com/TsbkUYT.jpg" ><img src="https://i.imgur.com/TsbkUYT.jpg" align="left" height="200" ></a>
+<a href="https://i.imgur.com/cPTfG6C.jpg"><img src="https://i.imgur.com/cPTfG6C.jpg" align="left" height="200" ></a>
+<a href="https://i.imgur.com/6dcwlNf.jpg"><img src="https://i.imgur.com/6dcwlNf.jpg" align="left" height="200"></a>
  
