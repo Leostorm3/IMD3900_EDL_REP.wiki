@@ -79,3 +79,26 @@ Although most of the work this week was dispersed as individual work, and collab
 * 30 Minutes: Creating a software design
 
    Total: 5 Hours & 20 Minutes
+
+
+***
+
+
+# Week 3 - 02/05/2019
+
+## Introduction
+
+To begin Week 3 of developing our WebVR escape game, 
+
+
+## Challenges
+
+
+
+## Successes
+
+
+
+## Number of Hours Spent on project
+
+
