@@ -39,3 +39,15 @@ To do:
  - finalize a style and mood board (work in progress found below).
 
 ![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-0/p480x480/51016078_354245675412733_7637136083527925760_n.png?_nc_cat=107&_nc_ht=scontent.fykz1-1.fna&oh=e60f75cc01ca9d00cf6de9a655c138f7&oe=5D00973E)
+
+***
+
+## Entry 03, 02/05/19
+
+**Overview:**
+
+**Challenges:**
+
+**Successes:**
+
+**Time Spent:**
