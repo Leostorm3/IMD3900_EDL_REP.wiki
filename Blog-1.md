@@ -1,1 +1,0 @@
-[Week 1](https://github.com/Leostorm3/IMD3900_EDL_REP/wiki/Nick-Chojnacki's-Weekly-Dev-Blog#week-1---01232019)
