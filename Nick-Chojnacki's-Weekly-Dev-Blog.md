@@ -115,7 +115,7 @@ With the third week finalized, I believe our biggest successes are having a well
 * 1 Hour: Researching location ideas and making refined blueprints
 * 1 Hour: Researching sound effects
 
-   Total: 2 Hours
+   Total: 3 Hours
 
 ## Sprint of next week
 
