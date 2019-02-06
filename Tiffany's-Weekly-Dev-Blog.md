@@ -64,3 +64,12 @@ Not much progress has been made on my end due to other courses taking priority. 
 * Finalize the title of the game
 * Finalize the team name
 * Finish up the project proposal for the game
+
+# Milestone 3 - February 05, 2019
+Since the last milestone, we as a team were able to finish and submit the proposal for our game _Escape the Night_ (name still subject to changes)
+
+Not much progress has been made on my end due to other courses taking priority.  So my main focus will be as follows:
+* Create concept mock-ups of different types of puzzles in the game
+* Finalize the title of the game
+* Finalize the team name
+* Finish up the project proposal for the game
