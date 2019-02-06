@@ -88,17 +88,35 @@ Although most of the work this week was dispersed as individual work, and collab
 
 ## Introduction
 
-To begin Week 3 of developing our WebVR escape game, 
+To begin Week 3 of developing our WebVR escape game, we wanted to complete a chunk of the design work in order to start the coding for our game. We need to finalize the designing of our puzzles and environment in order to move onto the 3d modelling and code phase. To begin this objective, I researched some possible inspirations for environments, such as other pieces of media (games, renders, and movies), and locations around the world. Nicholas and I decided to sit down together and discuss a more detailed blueprint of the environments layout. We came up with ideas of possible color schemes and prop placements in our environment. 
+
+While Nicholas was drawing the more detailed aspects, I moved back to creating sounds for the environment. I began by creating some better music that was able to be looped as menu music. I decided to research other pieces of music which were produced for movies and games. I came to the result that the waterphone was an instrument used to produce the majority of horror sounds. Using my music software, I made chords using the waterphone and added ambient piano loops with it. It resulted in a very horrific loop which we now have as our menu music (as seen in figure 1 & 2). After creating some menu music, I began making more background music. I produced some ambiance last week but it didn't quite create the mood we were looking for. I took the file from last week and added more piano chords, another layer of ambiance in a different octave and increased the tempo. This created a sound which better suited our game which we will be using for a looped ambiance in our background.
+
+To finalize my third week, I began research for possible sound effects to be used in our game for things such as walking, background contribution, object physics and objective sounds. I created some to be used as indicators of clues or objectives but I also found great royalty free sounds to be used in our background and for character movements.
+
+[FIGURE 1: Menu music created with waterphone](https://drive.google.com/open?id=1zIQMjHUTaOfgCwJ7qslXOjaCdG6EviZx)
+
+[FIGURE 2: Menu Music Sample](https://drive.google.com/open?id=1cKVrEVt5gOOtc14BIZ27ijkEQJJ8IiG3)
 
 
 ## Challenges
 
+Although there were not many challenges, there was still the struggle to find the right sound which we wanted. It required a lot of iterations creating different chords within different octaves. I also had to play with the instrument itself and fine tune it to produce higher pitches with lower cutoffs. 
 
 
 ## Successes
 
+With the third week finalized, I believe our biggest successes are having a well developed layout of our environment with detailed sketches showing where possible puzzles could be placed. Another big success is having our music created for both our in game and menu. It will allow us to focus on mainly the puzzle and code elements of our game for next week.
 
 
 ## Number of Hours Spent on project
 
+* 3 Hours: Creating menu and background music
+* 1 Hour: Researching location ideas and making refined blueprints
+* 1 Hour: Researching sound effects
 
+   Total: 2 Hours
+
+## Sprint of next week
+
+Next week we plan on designing our puzzles to be implemented into our game, we are currently preparing by researching puzzles from other media and creating possible sketches. We have assigned Nicholas and Tiffany  to do some research on the designs as Etienne primarily will be working on possible code structure for their findings. I will working on both ends, by doing research on puzzles at home and working on the coding process with Etienne in class. We plan on researching for around an hour and half each, and plan to research the code for the first 2 hours of class. This will give us enough information to create a basis of where we want to begin our implementation phase of the coding and the final designs for the puzzles. 
