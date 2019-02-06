@@ -45,9 +45,32 @@ To do:
 ## Entry 03, 02/05/19
 
 **Overview:**
+This week I was mainly focused on conceptual art to try and get started on modelling as soon as possible. I was able to create a more finalized art for the starting/main room of the basement with some basic props that will be in the room. This is because I am aware of how long modelling can take and because we have yet to decide on the poly count of our environment. Below you will find the drawing of the main room and the references that went towards its production.
+
+
+**Main Room Design**
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/51472367_301194290600258_885487961397788672_n.jpg?_nc_cat=106&_nc_ht=scontent.fykz1-1.fna&oh=17025bd922075f832affdca91f73c9ef&oe=5CE4842D)
+
+**Reference material**
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/51415483_284391385522066_4495205405848240128_n.jpg?_nc_cat=102&_nc_ht=scontent.fykz1-1.fna&oh=5ce4c22d45fb4459bf2e19e66f526cd3&oe=5CE72641)
+
+![](https://cdn.vox-cdn.com/thumbor/gP6Vqga4_y8TDzvIzPMJcJZsALE=/0x0:1920x1080/1200x800/filters:focal(807x387:1113x693)/cdn.vox-cdn.com/uploads/chorus_image/image/57142977/The_Evil_Within_2_workbench.0.jpg)
+
+![](https://media-cdn.tripadvisor.com/media/photo-s/0e/35/cd/27/serial-killer-s-lair.jpg)
 
 **Challenges:**
+Some of the challenges that I faced this week was trying to delegate time to each of my assignments. This left me with little time to work on this project as other due dates were approaching much sooner and I was already having difficulties with them.
 
+Another roadblock that I had come across is that we have yet to decide all of the puzzles, so I was unsure of some of the objects or key props that were needed in the rooms. This is where I took it upon my better judgement and referenced some of our previous conversations to create a bare minimum of what was needed in the main room. This does not include clues within drawers or detail on pictures/photographs.
+ 
 **Successes:**
+What I did accomplish was the layout and design of the main room, and I was able to talk to the other members of my group to see what we needed to complete by the end of this week. We were able to add a lot more issues to our github project and from there we should be able to keep track of everything that is being done and needs to be done. 
 
 **Time Spent:**
+The time spent on the drawing was around 1 1/2 hours, this was extended by maybe another half hour due some research for reference material to begin drawing.
+
+the time spent discussing with my group was around 45 minutes to an hour. This was spent creating more issues and updating the projects in-progress and completed works sections.
+
+**Things to work on for next week**
+ - Continue/finish with the concept art of rooms ( finish the remaining rooms ) 
+ - Start modelling key props and set dressing ( prioritize ones that relate to puzzles )
