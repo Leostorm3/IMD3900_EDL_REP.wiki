@@ -66,10 +66,18 @@ Not much progress has been made on my end due to other courses taking priority. 
 * Finish up the project proposal for the game
 
 # Milestone 3 - February 05, 2019
-Since the last milestone, we as a team were able to finish and submit the proposal for our game _Escape the Night_ (name still subject to changes)
+Since the last milestone, we as a team were able to finish and submit the proposal for our game _Escape the Night_ (name still subject to changes).  We also finalized that the game will take place in the basement of a house and that one of the main items in the game that the player will need to use frequently is the smartphone
 
-Not much progress has been made on my end due to other courses taking priority.  So my main focus will be as follows:
-* Create concept mock-ups of different types of puzzles in the game
-* Finalize the title of the game
-* Finalize the team name
-* Finish up the project proposal for the game
+Things that were either changed or not complete. We have yet to finalize a name for our team.  The name will be decided within the next few weeks if we can all find a name that we can agree on.  I changed my plan from creating mock-ups for puzzles to creating mock-ups for props.  The reason behind this is that the puzzles rely on props.  It would be more efficient creating props with a base idea that can be repeated a few times for some puzzles.
+
+One main accomplishment though was creating one of the main props for the game, the smartphone.  This prop will allow the player to contact player 2 in which both of them need to cooperate to win the game.  It is a touchscreen phone and I placed a big crack in the phone over the front facing camera as to destroy the idea of video chatting a person for help within the game.
+
+![This week's sketches](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/51434267_2300136056889677_8727799649177436160_n.jpg?_nc_cat=111&_nc_ht=scontent.fykz1-1.fna&oh=df88445fae34dad18f0f1db10d223599&oe=5CF3432F)
+
+As seen with the phone sketch, there is a key and coins sketch.  Those designs are in the works and will soon be finalized
+
+Plans
+The plans for the next coming week are as follows:
+* Sketch up some base props
+* Create roughly 2-4 variations of the same type of base prop
+* Finalize best props
