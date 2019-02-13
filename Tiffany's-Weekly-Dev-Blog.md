@@ -81,3 +81,14 @@ The plans for the next coming week are as follows:
 * Sketch up some base props
 * Create roughly 2-4 variations of the same type of base prop
 * Finalize best props
+
+# Milestone 4 - February 12, 2019
+This week's sprint got sidetracked due to other course commitments.  Nick and I focused on finalizing which props will make it into the game so that him and Étienne can start begin to code the game.
+
+Unfortunately, this left no sketches done for this sprint.
+
+Plans
+The plans for the next coming week are:
+* Start, complete, and present the alpha presentation.
+* Sketch base props and variations
+* Finalize best props
