@@ -74,3 +74,34 @@ the time spent discussing with my group was around 45 minutes to an hour. This w
 **Things to work on for next week**
  - Continue/finish with the concept art of rooms ( finish the remaining rooms ) 
  - Start modelling key props and set dressing ( prioritize ones that relate to puzzles )
+
+***
+
+## Entry 04, 02/12/19
+
+**Overview:**
+This week was not a very productive week on my end. I was able to get through a few more designs including the hallway, and designs for the objective light, button, and a key design.
+
+**Hallway Design**
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/52281270_2135653663147236_7382691311695953920_n.jpg?_nc_cat=108&_nc_ht=scontent.fykz1-1.fna&oh=767595051ae82db7389e4fcdd43329cf&oe=5CF93ECD)
+
+**Objective Light Design**
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/51966242_290105664987990_7589722706891767808_n.jpg?_nc_cat=107&_nc_ht=scontent.fykz1-1.fna&oh=eb1b2055bdceffff880e99866c3e78d0&oe=5CFCFFEF)
+
+**Button Design**
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/51758607_644644055955362_1088123071019089920_n.jpg?_nc_cat=103&_nc_ht=scontent.fykz1-1.fna&oh=6cf765e172c4ea4d8a34676ef3cf683b&oe=5CFB5FD6)
+
+**Key Design**
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/51855799_1901329479989010_3732636389099962368_n.jpg?_nc_cat=106&_nc_ht=scontent.fykz1-1.fna&oh=b22b09de145c064301c5671022836233&oe=5CE23096)
+
+**Challenges:**
+One of the biggest challenges was trying to find time to work on this project. I was constantly busy with other classes, studying for midterms, and the other assignment that was due for this class. The other challenge that I faced was not having a complete list of the puzzles, where if I had more to go off of, I could begin the art for those.
+
+**Successes:**
+Still being able to slot some time in to create more art was really as much of a success as I could get. I was able to do some of the layout/design of the hallway that is just outside of the main room, marking the other connections that the hallway contains. I was also able to create some rough designs of the objective light that will be positioned above the exit door, and the button that will activate it. With the puzzle design still in work I was able to create a design for a key which I knew was going to be in the game no matter what. 
+
+**Time Spent:**
+The time spent on these designs was probably close to 2 hours, while the research done was around 45 minutes.
+
+**Things to work on for next week**
+Next week is reading week, where I expect to be able to work more freely on this project and I hope to complete all of the remaining rough designs so that we are able to start modelling. 
