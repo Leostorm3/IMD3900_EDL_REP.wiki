@@ -120,3 +120,42 @@ With the third week finalized, I believe our biggest successes are having a well
 ## Sprint of next week
 
 Next week we plan on designing our puzzles to be implemented into our game, we are currently preparing by researching puzzles from other media and creating possible sketches. We have assigned Nicholas and Tiffany  to do some research on the designs as Etienne primarily will be working on possible code structure for their findings. I will working on both ends, by doing research on puzzles at home and working on the coding process with Etienne in class. We plan on researching for around an hour and half each, and plan to research the code for the first 2 hours of class. This will give us enough information to create a basis of where we want to begin our implementation phase of the coding and the final designs for the puzzles. 
+
+
+
+***
+
+
+# Week 4 - 02/12/2019
+
+## Introduction
+
+The fourth week being compared to the previous three weeks has been the least intensive in terms of workload. We had a couple topics which we wanted to discuss before the end of the week regarding our game. The biggest and most time consuming topic was the plot to our game. We discussed and created a plot which will allow the user to immerse themselves in a story while they progress. The reason we wanted to implement a plot is because without one it leaves the user confused and asking questions. We decided on a final plot which follows the story of a man who is psychologically injured (Full synopsis can be found in figure 1). We later disused the puzzles in our game, and how we want to approach them. More specifically, the UI of the game and if we wanted to go down the path of picking up one item at a time or having an inventory displayed by a HUD on the users display.
+
+Despite having lots of time to discuss, having to make an entire plot which made sense and had the qualities we wanted our game to have, we fell short on time being able to make a final decision for the UI. We later on in the week continued to research puzzles so we could gather up all of our research and start making final decision on what we want to implement. I took the time to make a document listing puzzles from different sources of media, describing the title, what source and the description of the puzzle. Many of these were from our original inspirations such as Resident Evil and Silent Hill (document can be seen in figure 2 and 3).
+
+[FIGURE 1: Plot for game](https://drive.google.com/open?id=1kZQNJ9cHrXbc0jx6FtZOqyExBMp4PU_m)
+
+[FIGURE 2: Puzzle research](https://drive.google.com/open?id=1fa4Nn2aV-_LRqpafaax_bR9qCIU15WJ1)
+
+[FIGURE 3: Puzzle research cont.](https://drive.google.com/open?id=1Yx2_G6ICeGOHnwapiTkhrkodi5XchjI-)
+
+## Challenges
+
+The major challenge we faced this week was developing a plot which worked for our genre and environment which we decided on. There was conflict trying to agree on the type of horror we wanted to focus on, some wanted a more paranormal approach and other wanted the psychological horror approach. We had to come up with compromises in ways which suited all of our desires for our game but kept it a great experience to the user.
+
+## Successes
+
+Our biggest success was being able to create a meaningful message through our game, we believe this was just an assignment to get us to learn the concepts of webVR but we are making it more than that and creating a real experience for the player.
+
+
+## Number of Hours Spent on project
+
+* 4 Hours: Creating a plot
+* 2 Hour: Researching puzzles
+
+   Total: 6 Hours
+
+## Sprint of next week
+
+Next week Etienne and I plan on started the base code for some puzzles while Nicholas and Tiffany continue to design more puzzles and get started on the 3D Models for their already created game objects such as keys, locks, and other puzzle items.
