@@ -200,6 +200,6 @@ Our biggest success this week would be having most designs done so we can move o
 
 ## Sprint of next week
 
-Next week Etienne and I plan on importing the environment for the basement in Maya and creating boundaries for the player, including the walls and doors. We will need these because some doors will not be accessible at certain times and we don't want the player clipping through the walls out into the outside environment.
+Next week Etienne and I plan on importing the environment for the basement from Maya and creating boundaries for the player, including the walls and doors. We will need these because some doors will not be accessible at certain times and we don't want the player clipping through the walls out into the outside environment.
 
 We have uploaded our code of the basic environment onto github including some textures we will be using for future objects.
