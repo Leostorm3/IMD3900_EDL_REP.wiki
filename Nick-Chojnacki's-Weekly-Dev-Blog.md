@@ -202,4 +202,8 @@ Our biggest success this week would be having most designs done so we can move o
 
 Next week Etienne and I plan on importing the environment for the basement from Maya and creating boundaries for the player, including the walls and doors. We will need these because some doors will not be accessible at certain times and we don't want the player clipping through the walls out into the outside environment.
 
+Nicholas and Tiffany plan on beginning the modelling of puzzle objects and any other miscellaneous environment models so that we can import what we need into the environment to set boundaries where they are needed. For example if there is a couch in the corner of the room, we do not want the player to be able to walk onto the couch.
+
+We expect to allocate our entire class time and next week to these tasks, we do not believe these tasks will be complete in a weeks amount of work but we are aiming to finish a majority of it.
+
 We have uploaded our code of the basic environment onto github including some textures we will be using for future objects.
