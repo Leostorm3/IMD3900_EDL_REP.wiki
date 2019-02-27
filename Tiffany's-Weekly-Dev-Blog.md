@@ -96,8 +96,11 @@ The plans for the next coming week are:
 # Milestone 5 - February 26, 2019
 Before the break, I finished assisting and presenting the alpha presentation.  I designed a logo that will
 be used in-game.  It has significance to the story so I am going to leave out the rationale of the two designs.
-![Logo 1](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/53001492_546431532432840_8273959311231680512_n.png?_nc_cat=109&_nc_ht=scontent.fykz1-1.fna&oh=a4550e0a540d98bcffee1910a5628e26&oe=5CE7B0F9)
-![Logo 2](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/52774111_293533961330400_977048658329468928_n.png?_nc_cat=101&_nc_ht=scontent.fykz1-1.fna&oh=d293e80a2aa922b546060c01083a7e48&oe=5CE1CA3F)
+
+<img src="https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/53001492_546431532432840_8273959311231680512_n.png?_nc_cat=109&_nc_ht=scontent.fykz1-1.fna&oh=a4550e0a540d98bcffee1910a5628e26&oe=5CE7B0F9" alt="Logo 1" width="250" height="250">
+<img src="https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/52774111_293533961330400_977048658329468928_n.png?_nc_cat=101&_nc_ht=scontent.fykz1-1.fna&oh=d293e80a2aa922b546060c01083a7e48&oe=5CE1CA3F" alt="Logo 2" width="250" height="250">
+
+
 
 After the presentation I continued with some more concepts, which I unfortunately do not have images for.
 No progress was made during the reading week.
