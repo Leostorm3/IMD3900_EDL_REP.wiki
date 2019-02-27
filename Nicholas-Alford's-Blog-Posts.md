@@ -105,3 +105,26 @@ The time spent on these designs was probably close to 2 hours, while the researc
 
 **Things to work on for next week**
 Next week is reading week, where I expect to be able to work more freely on this project and I hope to complete all of the remaining rough designs so that we are able to start modelling. 
+
+***
+
+## Entry 05, 02/26/19
+
+**Overview:**
+This past week and a bit were spent mainly studying for the midterm and working on other large assignments, so I was unable to get a lot done. However there was still some time for some rough sketching of the bathroom and how the space would be set up.
+
+**Bathroom Design**
+
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-0/p480x480/53410150_369335450557310_3159621819770601472_n.jpg?_nc_cat=107&_nc_ht=scontent.fykz1-1.fna&oh=acd9ef8347316c4853b8ceabb9f668b1&oe=5CE46134)
+
+**Challenges:**
+Yet again, it seems like the most reoccurring challenge that I have faced is time constraints between multiple classes and projects. With midterms both before and after the reading week, as well as assignments, it left little leeway for this project.
+
+**Successes:**
+I was able to complete a rough draft of the bathroom, the contents in it, and the setup of the room placement. As pictured above it will connect to a secondary room that branches off from the hallway. It contains three main pieces; the sink, bathtub with curtain, and the toilet. The position of the room left me unable to easily draw it, but there will be a hole in the wall opposite of the sink and doorway. This will likely contain a piece towards completing a puzzle.
+
+**Time Spent:**
+I spent about 1 to 2 hours, mainly trying to get the layout in an order that would be simple and that the other members within my group agreed upon. There wasn't much iteration as I had already shown them the initial plan for the objects placements.
+
+**Things to work on for next week**
+For the upcoming classes I will have finished the complete floor plan sketch and started modelling, this will help push towards implementing the props into the game and testing the capabilities that we have.
