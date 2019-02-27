@@ -159,3 +159,47 @@ Our biggest success was being able to create a meaningful message through our ga
 ## Sprint of next week
 
 Next week Etienne and I plan on started the base code for some puzzles while Nicholas and Tiffany continue to design more puzzles and get started on the 3D Models for their already created game objects such as keys, locks, and other puzzle items.
+
+
+
+***
+
+
+
+# Week 5 - 02/26/2019 
+
+## Introduction
+
+During week 5, alot of other course work has gotten in the way of making significant progress in our webVR game, we have been tied up with midterms and many other assignments. Although that was the case, we still managed to get some work done, just not much. Nicholas and Tiffany have continued to work on the designing of the game. I have moved over to the coding aspect at this time in our project. I have been working on creating the base environment for our vr world (as seen in figure 1). I have created the basic plane which will act as our ground for the environment, which I have textured using newly learned variables such as "repeat" (as seen in figure 2) and I have created a dome to act as our sky or background if we decide to have windows or some sort of view out of the basement environment. I have also coded in the position of which the player will be in environment on the y-axis for now, we need to do some user testing to see if it is a comfortable height to our users.
+
+I have began creating the environment in autodesk Maya and plan on importing it as a full object rather than creating separate walls in aframe. This way, textures can be baked onto the environment rather than having to put them all on manually and it can be modified more concisely.
+
+While taking away from the coding aspect I had to do lots of research on textures to clarify with my team what sort of look we wanted to go for in terms of walls, floor, accents and props. This was best done before starting all of the intensive work because it will save us time and allow us to be on the same page once everyone begins modelling different objects. I also thought of ways as to how we will be texturing our objects, because many of the textures change in game. We needed to have a way for us to be able to achieve the effects we want in game such as a phone screen changing and walls being manipulated.
+
+[FIGURE 1: Basic Environment](https://drive.google.com/file/d/1zIQMjHUTaOfgCwJ7qslXOjaCdG6EviZx/view?usp=sharing)
+
+[FIGURE 2: Texture of floor](https://drive.google.com/file/d/1Yx2_G6ICeGOHnwapiTkhrkodi5XchjI-/view?usp=sharing)
+
+## Challenges
+
+The major challenge I faced this week was trying to figure out how we will import some of our textures in game. Lots of our objects textures will change throughout the game, such as the phones screen, and the walls being torn, bending reality. I had to figure out a way which we could do this, without causing errors or causing my group to do extensive amounts of texturing. Without lots of knowledge in webVR it is quite a challenge and we haven't come to a final conclusion yet but we plan on testing out our thoughts once we have objects and their textures completed.
+
+## Successes
+
+Our biggest success this week would be having most designs done so we can move onto modelling and start importing our environment into aframe, this is our week where we have broken into the production stage of the project. By the looks of how we are progressing during class time, it feels as though we have enough knowledge in aframe to get the environment done with ease.
+
+
+## Number of Hours Spent on project
+
+* 1 Hour: Creating basic environment
+* 1 Hour: Begin creating basement environment in maya
+* 1 Hour: Research textures
+
+
+   Total: 3 Hours
+
+## Sprint of next week
+
+Next week Etienne and I plan on importing the environment for the basement in Maya and creating boundaries for the player, including the walls and doors. We will need these because some doors will not be accessible at certain times and we don't want the player clipping through the walls out into the outside environment.
+
+We have uploaded our code of the basic environment onto github including some textures we will be using for future objects.
