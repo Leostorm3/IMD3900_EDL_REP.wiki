@@ -108,3 +108,28 @@ No progress was made during the reading week.
 Goal for this week
 * Start working on some 3d models
 * Start working on some textures
+
+# Milestone 6 - March 05, 2019
+
+As planned, 3D models have started to be worked on.  Due to the need for the models to be done quickly, textures will be allocated for when the models are mostly done and ready to import into the VR environment.
+
+Down below are image of some of the models:
+<img src="https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/53337718_2233489780244356_1324437733627658240_n.png?_nc_cat=105&_nc_ht=scontent.fykz1-1.fna&oh=7e3f9dd1cff5ea68c28449cd09f827bb&oe=5D25906B" alt="Bath Tub">
+<br>
+Bath Tub
+<br>
+<img src="https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/53544462_2263885497191046_6428332239741779968_n.png?_nc_cat=103&_nc_ht=scontent.fykz1-1.fna&oh=c9508291a1146668933eb244728602e6&oe=5D0ECBAD" alt="Phone Up">
+<br>
+Phone-Screen Side
+<br>
+<img src="https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/53646070_398630564300434_7311748420585127936_n.png?_nc_cat=105&_nc_ht=scontent.fykz1-1.fna&oh=09e9977720f484326fd51980d2e29a6d&oe=5D13CB29" alt="Phone Down">
+<br>
+Phone-Back side
+<br>
+<img src="https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/53362491_382888875834569_6186259765451030528_n.png?_nc_cat=102&_nc_ht=scontent.fykz1-1.fna&oh=75982ee22c399dfcc1f90eeacf705f54&oe=5D106267" alt="keyCard">
+<br>
+Key Card
+<br>
+
+Goals for this week:
+Model 50-75% of all models
