@@ -113,7 +113,7 @@ Goal for this week
 
 As planned, 3D models have started to be worked on.  Due to the need for the models to be done quickly, textures will be allocated for when the models are mostly done and ready to import into the VR environment.
 
-Down below are image of some of the models:
+Down below are image of some of the models, untextured:
 <img src="https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/53337718_2233489780244356_1324437733627658240_n.png?_nc_cat=105&_nc_ht=scontent.fykz1-1.fna&oh=7e3f9dd1cff5ea68c28449cd09f827bb&oe=5D25906B" alt="Bath Tub">
 <br>
 Bath Tub
