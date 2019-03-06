@@ -128,3 +128,36 @@ I spent about 1 to 2 hours, mainly trying to get the layout in an order that wou
 
 **Things to work on for next week**
 For the upcoming classes I will have finished the complete floor plan sketch and started modelling, this will help push towards implementing the props into the game and testing the capabilities that we have.
+
+***
+
+## Entry 06, 03/05/19
+
+**Overview:**
+This week was quite frustrating for me, as my Maya was not cooperating with what I wanted to do. Overall I was able to get work done on some of the modelling and plan to focus on that for the upcoming class.
+
+**Challenges** 
+As previously stated, my Maya on my computer at home was having some technical issues, where I was unable to adjust the objects within the scene as freely as I should be able to. It constantly snapped to grid points, even without the grid magnet or hotkey in use. This was the biggest challenge that I faced this week, because it severely inhibited my ability to work on this assignment during the spare time between other projects.
+
+**Successes**
+I was able to make some progress on the design of the objective light model, this involves basic shapes like a cylindrical base with another cylinder stacked on top, which is where the glass shell will start.
+
+Top down view
+
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-0/p480x480/53572999_563566867493663_7076726500182982656_n.png?_nc_cat=102&_nc_ht=scontent.fykz1-1.fna&oh=3d81888d781f3739632a868393262a4a&oe=5CDBB43B) 
+
+angled view (3/4)
+
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-0/p480x480/54213623_380939929394033_5152848895541248000_n.png?_nc_cat=103&_nc_ht=scontent.fykz1-1.fna&oh=0a5e75300391aee2c7443bf01fdc19d0&oe=5D206A9C)
+
+reference sketch
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/51966242_290105664987990_7589722706891767808_n.jpg?_nc_cat=107&_nc_ht=scontent.fykz1-1.fna&oh=f345ee97854b871e25c2e10349214da5&oe=5D248CEF)
+
+**Time Spent:**
+For the modelling I was able to spend maybe 30 minutes actually modelling, but I spent over an hour trying to fix my Maya, with no result.
+
+**Things to work on for next week**
+More modelling. The more I am able to get done the better. I am looking at finishing the props that I had sketched and hopefully getting more generic props done as well.
+
+**GitHub commits**
+I am not one of the people tasked with coding, so there is not much that I have committed. I have put the Maya file pictured above onto GitHub so that when complete, all team members will gain access.
