@@ -218,3 +218,35 @@ We have uploaded our code of the basic environment onto github including some te
 
 ## Introduction
 
+During week 6 I have continued my progress to complete the base environment in A Frame. I have set my main focus on getting the environment modeled. During the week I have continued modelling the environment in Autodesk Maya such as the basic room shapes and their details, I along with the stairs to the basement (as seen in Figure 1). I referred to the floor plans and room sketches we had initially created using the dimensions specified by Nicholas to create the exact layout of the basement and to create specific details within the room such as barred windows (as seen in figure 2). I have used a method of keeping the rooms a standard cube and cutting holes where needed, this way we are able to UV map and texture with ease. 
+
+While I have been modelling the environment further, Tiffany and Nicholas have been modelling the props for the environment such as the bathtub and the lights used as indicators for finishing a puzzle.
+
+[FIGURE 1: Beginning Room and stairs](https://drive.google.com/file/d/1zIQMjHUTaOfgCwJ7qslXOjaCdG6EviZx/view?usp=sharing)
+
+[FIGURE 2: Barred window in room 1](https://drive.google.com/file/d/1Yx2_G6ICeGOHnwapiTkhrkodi5XchjI-/view?usp=sharing)
+
+## Challenges
+
+There were many manipulations with faces and vertices to create the exact shape and detail to the room while trying to keep it a clean square shape. The only challenge which I came across was having to manipulate the model by creating clean cuts and connections at the bottom of the shape to create base boards for the room. It required me to re skeleton the model to keep its shape and have clean UV Mappings.
+
+## Successes
+
+The biggest success of this week would be completing the first room and having a very clean UV skeleton to work with in the future. It will allow my texturing to go by more quickly than planned because the UV maps are going to be quick to map.
+
+
+## Number of Hours Spent on project
+
+* 3 Hours: Modelling environment in maya
+
+   Total: 3 Hours
+
+## Sprint of next week
+
+Next week I plan on progressing my environment modelling by completing the rest of the rooms and UV Mapping them to be textured. We will need to get this finished because we need to begin importing models into A-Frame to start creating our boundaries for walls and doors. 
+
+While I am doing this, Nicholas and Tiffany will continue to model props for the environment and begin importing them into my environment scene.
+
+We expect to allocate next week to finishing all of the modelling for props and environment, not including puzzles themselves. We expect to have the main game props and environment finished by next week.
+
+We have uploaded all of our finished and updated maya files to github.
