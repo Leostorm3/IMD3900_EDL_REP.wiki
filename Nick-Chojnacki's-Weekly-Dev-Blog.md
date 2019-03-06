@@ -207,3 +207,14 @@ Nicholas and Tiffany plan on beginning the modelling of puzzle objects and any o
 We expect to allocate our entire class time and next week to these tasks, we do not believe these tasks will be complete in a weeks amount of work but we are aiming to finish a majority of it.
 
 We have uploaded our code of the basic environment onto github including some textures we will be using for future objects.
+
+
+
+***
+
+
+
+# Week 6 - 03/05/2019 
+
+## Introduction
+
