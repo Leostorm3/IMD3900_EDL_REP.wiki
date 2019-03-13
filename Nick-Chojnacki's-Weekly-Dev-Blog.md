@@ -250,3 +250,61 @@ While I am doing this, Nicholas and Tiffany will continue to model props for the
 We expect to allocate next week to finishing all of the modelling for props and environment, not including puzzles themselves. We expect to have the main game props and environment finished by next week.
 
 We have uploaded all of our finished and updated maya files to github.
+
+
+
+***
+
+
+
+# Week 7 - 03/13/2019 
+
+## Introduction
+
+During week 7 I have continued to model the full environment excluding props for our game. While modelling I used the multi cut tool in maya a lot to connect walls together and to create new seems to connect certain edges together to create corners and doorways. I have successfully finished this task during this week. I have modeled the rooms below:
+
+* Main room (as seen in figure 1)
+* Hallway (as seen in figure 2)
+* Secondary room (as seen in figure 3)
+* Bathroom (as seen in figure 3) 
+* Storage close (as seen in figure 4)
+* Stairwell (as seen in figure 5)
+
+To save Tiffany and Nicholas some time as they are the lead modelers, I also UV mapped the entire the environment as well as applied placeholder textures to save them some time (as seen in figure 6).
+
+[FIGURE 1: Main Room](https://drive.google.com/file/d/1_RL-i2FESRfibthLG1xAoLbGD4mfQQ8E/view?usp=sharing)
+
+[FIGURE 2: Hallway](https://drive.google.com/file/d/1v0lBZ37Fyra_REMnStv5EaPTrxw7kJbq/view?usp=sharing)
+
+[FIGURE 3: Secondary room and bathroom](https://drive.google.com/file/d/1ncOhYcbLOViCVi1S2NXyZDdJF-MER5Rm/view?usp=sharing)
+
+[FIGURE 4: Storage closet](https://drive.google.com/file/d/1qgWiSVB4RHkv1UcLoEj62Po-UV0f0aht/view?usp=sharing)
+
+[FIGURE 5: Stairwell](https://drive.google.com/file/d/1YXvj38_3HXoL9HS6Xhuyd6cnmQBCypvr/view?usp=sharing)
+
+[FIGURE 6: UV Mapping](https://drive.google.com/file/d/1UdWVpZlf_oKzHed8cVh_bfcwzTfZ8VKq/view?usp=sharing)
+
+## Challenges
+
+While modeling the environment I ran into one challenge which took me quite a bit of time to overcome. While making the storage closet and the stairway I ran into the problem of not allowing the shapes to clip through each other while maintaining the stairs to be flush with the wall. I had to try and make this one object because the texture of the wall needs to be seamless. This caused many iterations of cutting out a polygon to make the stairway and closet one shape with easy faces to UV Map.
+
+## Successes
+
+The biggest success of this week would be completing the entire environment while also having it UV mapped, this allows us to import it straight into a frame and begin working on our coding aspect more heavily, if changes are needed we can simply apply a new texture and import it back into a frame.
+
+
+## Number of Hours Spent on project
+
+* 4 Hours: Modelling and texturing environment in maya
+
+   Total: 4 Hours
+
+## Sprint of next week
+
+Next week I plan importing the scene into a frame and creating a navigation mesh for it. This will create the boundaries along the floor where the player is able to move. It will take into consideration the walls and doorways which I have created.
+
+While I am doing this, Nicholas and Tiffany will continue to model props for the environment and begin importing them into my environment scene. Etienne on the other hand is going to be stepping away from the mobile client and getting some puzzles working to import into the game.
+
+We expect to allocate next week to finishing all of the modelling for props and getting player movements working within the environment.
+
+We have uploaded all of our finished and updated maya files to github along with any code that was created or updated.
