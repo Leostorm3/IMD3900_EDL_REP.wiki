@@ -84,3 +84,8 @@ the player must balance it exactly in the middle
 
 These are the puzzle and associated mechanic I came up with.  They still need to be modified to be tailored according to our time frame. 
 
+
+# Blog entry 7, date: 03/12/19 
+
+***
+So most of the progress as been made on menu interaction for the telephone. The design itself is not finale, its mostly just placeholder to hold all the menu. So far the menu layout adapts itself 100% to any computer or phone that it is put through. There are now transition and button that transit each function and vise-versa the next step is to finish a beta presentation build for the class.
