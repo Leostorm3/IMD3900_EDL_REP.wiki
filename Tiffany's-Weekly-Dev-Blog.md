@@ -133,3 +133,11 @@ Key Card
 
 Goals for this week:
 Model 50-75% of all models
+
+# Milestone 7 - March 13, 2019
+
+The 3D models are coming along nicely, though pictures are unavailable at this point.  A possible change of scope for the project does lead to the fact that the some of the 3D models will go unused.  But in the long run will be easier on the entire team.  
+
+Goals for this week:
+* Continue to model
+* Prepare for the Beta Presentation (this holds priority)
