@@ -308,3 +308,40 @@ While I am doing this, Nicholas and Tiffany will continue to model props for the
 We expect to allocate next week to finishing all of the modelling for props and getting player movements working within the environment.
 
 We have uploaded all of our finished and updated maya files to github along with any code that was created or updated.
+
+
+***
+
+
+# Week 8 - 03/19/2019 
+
+## Introduction
+
+During week 8 I focused on coding in our movements for the game, making the player able to move and navigate their view with the camera. This will create the boundaries for which the player can walk on; not allowing them to pass through walls, doors, or scene props. After doing some research I was able to code in a plugin to our scene which automatically lets us create a nav mesh regardless of which environment we bring in (seen in figure 1) which is great since we are constantly adding assets. It allows us to create a boundary on any wall and objects placed in our scene. I then simply constrained the WASD movements to the nav mesh to not allow the player to move off of it.
+
+[FIGURE 1: Nav Mesh Plugin](https://drive.google.com/file/d/1PDzAKV59ksSbYoQMsIkoXcCbjZZ7v6zV/view?usp=sharing)
+
+## Challenges
+
+While creating a nav mesh for the environment I ran into challenges while beginning. There were multiple ways to implement a nav mesh. Many being more complex than others. But I knew that we are constantly adding to our scene and the nav mesh would need to keep changing, so adding a hard coded nav mesh would not be a good idea. I had to research for many hours and try many variations to make it work but also keeping it dynamic.
+
+## Successes
+
+The biggest success of this week would be completing the entire environments navigation mesh while also creating a dynamic plugin to use with it and finishing the player movements as well. I have completed more than I thought I would this week which will allow me to progress further into the coding of the game quicker.
+
+## Number of Hours Spent on project
+
+* 4 Hours: Researching Nav Mesh implementations
+* 5 Hours: Coding Nav Mesh
+
+   Total: 9 Hours
+
+## Sprint of next week
+
+Next week I plan importing taking our environment with the nav mesh built in and creating the physics for the environment and its objects. I will use an aframe physics system plugin to build bounding boxes around the walls and floors to create barriers so objects can drop and not pass through. I will also try to work with ligting to create a dark environment and start creating the horror mood we want.
+
+While I am doing this, Nicholas and Tiffany will make the neccessity puzzle pieces we need to move forward onto the final task of coding in the puzzles.
+
+We expect to allocate next week to finishing all of the modelling for puzzle props and importing everything into the scene once they are finished.
+
+We have uploaded all of our finished and updated maya files to github along with any code that was created or updated.
