@@ -141,3 +141,14 @@ The 3D models are coming along nicely, though pictures are unavailable at this p
 Goals for this week:
 * Continue to model
 * Prepare for the Beta Presentation (this holds priority)
+
+# Milestone 8 - March 19, 2019
+
+This past week was focused on getting things ready for the beta presentation.  I had to quickly switch over to texturing so that the environment looked decent for the demo.  I laid out the UVs in a 1x1 square in Maya but after the presentation, I realized I can spread them out even more so that they look nicer.
+
+<img src="https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/53769974_405783946899727_7160305644640141312_n.png?_nc_cat=103&_nc_ht=scontent.fykz1-1.fna&oh=c0c30886802b2318fb3970f779282231&oe=5D1BFA25" alt="Phone Down">
+
+Goals for this week:
+* Finish up the desk model
+* Begin UVing and texturing models
+
