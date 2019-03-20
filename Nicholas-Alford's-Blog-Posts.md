@@ -164,3 +164,31 @@ More modelling. The more I am able to get done the better. I am looking at finis
 
 **GitHub commits**
 I have put the Maya file pictured above onto GitHub so that when complete, all team members will gain access. It can be found in the Maya Assets folder.
+
+***
+
+## Entry 8, 03/19/19
+
+**Overview:**
+This past week was spent mainly on the beta presentation, and beginning the progress of the second assignment.
+
+**Challenges**
+Finding time for the project after the beta presentation was difficult as I have the other assignment for this class due the following week. This was the main challenge for me to deal with, in addition to other classes, I have been feeling a bit overwhelmed with the work. That being said, my teammates have been incredibly supportive and have helped out where they can.
+
+**Successes**
+I was able to get the main large props modeled for the main room, which the focus of the game once the scope was lowered to be inclusive of the one room and hallway.
+
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/54257065_1999022503540348_3117737431843995648_n.png?_nc_cat=100&_nc_ht=scontent.fykz1-1.fna&oh=fd4b033083c19ac7bcf25020f6b36e74&oe=5D14F00B)
+
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/54430467_318638358791907_5128933912046731264_n.png?_nc_cat=109&_nc_ht=scontent.fykz1-1.fna&oh=5699ab749eddf68558f632b5602ae2bd&oe=5D0DB91C)
+
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/54728557_357012531567300_2402238976032243712_n.png?_nc_cat=107&_nc_ht=scontent.fykz1-1.fna&oh=6e9f258780956f551591bea9f7b8e7f9&oe=5D4B6653)
+
+**Time Spent:**
+I spent around 2 1/2 hours for the modeling and importing into the set, and around 2 hours on the beta presentation.
+
+**Things to work on for next week**
+I need to work on the second assignment, and more modeling for the set and props that will be interacted with.
+
+**GitHub commits**
+I committed all of the models into the Maya assets folder, with the main set that had the props imported.
