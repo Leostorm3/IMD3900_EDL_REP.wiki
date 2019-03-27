@@ -345,3 +345,43 @@ While I am doing this, Nicholas and Tiffany will make the neccessity puzzle piec
 We expect to allocate next week to finishing all of the modelling for puzzle props and importing everything into the scene once they are finished.
 
 We have uploaded all of our finished and updated maya files to github along with any code that was created or updated.
+
+
+***
+
+
+# Week 9 - 03/26/2019 
+
+## Introduction
+
+During week 9 I focused on importing a physics system into our VR environment. This included making bounding boxes around all walls, floors, ceilings and all prop objects. This allows for objects to fall with gravity and not fall through the floor and pass through solid objects using bounding detection. Using a plugin for a-frame I was able to easily source a script and add attributes to any object to create these bounding boxes. I did however need to set the size, type of bounding box, shape, and location of each. For the environment however I needed to create separate shapes for each wall, floor, and ceiling (as seen in figure because the collision detection happens between the outer perimeter of the bounding boxes. With bounding boxes being quite easily created, lighting was also essential to our game so that was another aspect which was completed this week, it works by casting a light using a penumbra angle off of where the cursor is (as seen in figure 2) because of this as the player gets closer to walls it will shrink the angle of light almost as if they were holding a flashlight (as seen in figure 3).
+
+[FIGURE 1: Bounding Boxes for main room](https://drive.google.com/file/d/1FbdTIaQuO8DjhO8MMP1jq2X_eSgQ0Nge/view?usp=sharing)
+
+[FIGURE 2: Light from far](https://drive.google.com/file/d/1_Cf0DH4PHRSc4Lo0aY-tHnTaWjeQSftW/view?usp=sharing)
+
+[FIGURE 2: Light being blocked by object](https://drive.google.com/file/d/1yE-oqJUrkFl187MAbX5P78Sr7ShY7Gb9/view?usp=sharing)
+
+## Challenges
+
+While creating the physics for the game, I ran into the problem where I initially tried to create a giant bounding box for the room itself but the problem with that was if an object was spawned inside of that, it would pull it to the outer edges because gravity wants it to be outside of that box. I had to do some research on this and find out some work around, where I came up with the simple idea of making a box for each wall.
+
+## Successes
+
+The biggest success of this week was having not only completed the physics system but also finding a way to light our scene very easily and allowing it to be consistent with the users movement. It gives it the horror feel that a lot of games have where a flashlight is the only source of visibility.
+
+## Number of Hours Spent on project
+
+* 5 Hours: Implementing physics
+
+   Total: 5 Hours
+
+## Sprint of next week
+
+Next week I plan on playing with systems to grab and drag objects in the 3D space so that our puzzle props can be manipulated and placed on surfaces where they will need to be for crucial game progression. I plan on using the mouse cursor and a anchor point for user clicking.
+
+While I am doing this, Nicholas and Tiffany will finalize all texturing for puzzle props which will be imported into the environment.
+
+We expect to allocate next week to finishing all of the texturing for puzzle props and importing everything into the scene once they are finished so that we can finalize our coding for the puzzles.
+
+We have uploaded all of our finished and updated maya files to github along with any code that was created or updated.
