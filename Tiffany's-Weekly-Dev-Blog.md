@@ -152,3 +152,10 @@ Goals for this week:
 * Finish up the desk model
 * Begin UVing and texturing models
 
+# Milestone 9 - March 27, 2019
+Fortunately, I was able to finish the desk model and began and finished the UV mapping for it.  There was another assignment for this course that prevented anymore progress to be made.
+
+Goals for this week:
+* Continue to UV map models
+* Assist the programmers with any tasks they are struggling with
+
