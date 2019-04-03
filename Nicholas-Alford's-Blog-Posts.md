@@ -192,3 +192,35 @@ I need to work on the second assignment, and more modeling for the set and props
 
 **GitHub commits**
 I committed all of the models into the Maya assets folder, with the main set that had the props imported.
+
+
+***
+
+## Entry 8, 04/02/19
+
+**Overview:**
+This past week has been spent modelling and texturing assets for the room and puzzles that will be incorporated into the game.
+
+**Challenges**
+As it is nearing the end of the term, there are lots of assignments to work on, and we have been communicating less than we were before so I spent a bit of time waiting on a response as to what needs to be modeled next. 
+
+**Successes**
+I was able to get the uv and textures done for the door, as well as model a base weight with a basic Lambert metalness, and a dice that will be used in a puzzle.
+
+Door
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/56450563_492298867969211_1904945710923513856_n.png?_nc_cat=106&_nc_ht=scontent.fykz1-1.fna&oh=0aa006d3702210393dd34a7020850401&oe=5D0428F1)
+
+Weight
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/54278983_396201310939303_189986340740268032_n.png?_nc_cat=104&_nc_ht=scontent.fykz1-1.fna&oh=4c61e80985e741fc6ac6e867d5d2d8da&oe=5D39D41E)
+
+Die
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/54463093_335466257081687_6157492482524315648_n.png?_nc_cat=102&_nc_ht=scontent.fykz1-1.fna&oh=81819607b7dff2fba0be4a1332937d7f&oe=5D07C5B5)
+
+**Time Spent:**
+the time spent on these totaled to around 2 and 1/2 hours for the modelling and texturing, but more was spent making adjustments based on specifications from my group members.
+
+**Things to work on for next week**
+As the deadline draws closer, I will be trying to get as much of the remaining modelling and texturing done as possible.
+
+**GitHub commits**
+All of the above mentioned items can be found in the repository in either the Maya assets, or the specified texture folder.
