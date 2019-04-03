@@ -385,3 +385,44 @@ While I am doing this, Nicholas and Tiffany will finalize all texturing for puzz
 We expect to allocate next week to finishing all of the texturing for puzzle props and importing everything into the scene once they are finished so that we can finalize our coding for the puzzles.
 
 We have uploaded all of our finished and updated maya files to github along with any code that was created or updated.
+
+
+***
+
+
+# Week 10 - 04/03/2019 
+
+## Introduction
+
+During week 10 I focus on implementing a system where the user can manipulate objects within our physics system. We need to allow users to pick up objects, move them around, and allow them to still work with physics. I implemented a system where the user can hover over objects using the cursor on screen and the object will turn a little transparent if it is movable. If the user clicks and holds the mouse they can move the object wherever they wish. If they let go while in the midst of a swing, the object obeys the laws of physics and is thrown with that speed. To keep the user from losing objects with this mechanic, the objects still apply to the rooms bounding boxes created last week, the object will bounce off of the walls, floor, and ceiling dynamically according to its mass value. Aside from getting the manipulation working I began working on shadows because we have a constant flashlight effect on the character. I have implemented dynamic real time shadows so that wherever the light hits any object, it will create a shadow on the environment in real time. This also works with picking an object up and moving it around, the shadow will follow the object (as seen in figure 1). I had to play around with softening to make the shadows seem realistic yet not take up a lot of memory while rendering, I used a component to only render shadows which are only in the cameras view. All of the work from week 10 can be seen in figure 2 below.
+
+[FIGURE 1: Dynamic Shadows](https://drive.google.com/file/d/1qb3AITR6DjR2Jj5nRpDT3Wxa1kIG-X6C/view?usp=sharing)
+
+[FIGURE 2: Manipulation and shadows](https://drive.google.com/file/d/1uPRbWFmNOpKHzLj2P9YETdutBixXvWAm/view?usp=sharing)
+
+## Challenges
+
+While creating the manipulation aspect of the game I ran into problems implementing it to a mouse. Most examples online and many plugins for manipulation seemed to only work for vive controllers. I had to spend a lot of time researching components and having work around functions to work with the mouse, but I eventually found a work around and got it to work.
+
+## Successes
+
+The biggest success of this week was that I have finished all of my coding modules for the term, I even coded in shadows which were a bit of extra work but I had the free time to do so. I now only have to repeat my already made code for all other objects which require it.
+
+## Number of Hours Spent on project
+
+* 2 Hours: Researching manipulation in A-frame
+* 5 Hours: Coding in manipulation to objects
+
+   Total: 7 Hours
+
+## Sprint of next week
+
+Next week I plan on optimizing our scene, I saw a problem last week where when adding text to our scene it drops to 6 frames per second. I used the stats plugin to see what was going on and it seems there was a lot of faces on our mesh, and it might be interfering. I plan on deleting everything we don't need and making that mesh count lower so that we can reach 60 frames per second.
+
+While I am doing this, Nicholas and Tiffany will import the assets into the final environment so that I can apply the physics to everything.
+
+Etienne on the other hand will finalize the puzzle code and input the phone aspect into my game code so that the communication can be seen.
+
+We expect to allocate next week to finishing the rest of the game and preparing for the final submission and presentation.
+
+We have uploaded all of our finished and updated maya files to github along with any code that was created or updated.
