@@ -159,3 +159,9 @@ Goals for this week:
 * Continue to UV map models
 * Assist the programmers with any tasks they are struggling with
 
+# Milestone 8 - April 02, 2019
+I continued to UV map the 3D models.  I moved to altering the Environment map since there is a reduction of scope, I deleted the unused rooms.  I began to layout the UV maps, but Maya keeps crashing.  So I'll have to slowly lay the UV maps in the grid and rescale them to fill the extra space.
+
+Goals for this week:
+*Finish the environment
+*Import models that are not altered by the player/game
