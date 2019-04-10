@@ -89,3 +89,13 @@ These are the puzzle and associated mechanic I came up with.  They still need to
 
 ***
 So most of the progress as been made on menu interaction for the telephone. The design itself is not finale, its mostly just placeholder to hold all the menu. So far the menu layout adapts itself 100% to any computer or phone that it is put through. There are now transition and button that transit each function and vise-versa the next step is to finish a beta presentation build for the class.
+
+# Blog entry 8, date: 04/01/19 
+
+***
+we are very near the final submission of our project most of the coding structure for puzzles has been implemented we are entering the phase of combining all the things together and making this project final
+
+# Blog entry 9, date: 04/10/19 
+
+***
+we have officially presented our project to the class this was a hard journey but i am glad to have finished it and to have survived it through and presented a awesome game to the class that me and my team could be quite proud of. Now I will see what exams awaits and other projects in the end of the year.
